@@ -4,5 +4,5 @@
 
 int main()
 {
-    std::cout << "privet!\n";
+    std::cout << "privet w!\n";
 }
